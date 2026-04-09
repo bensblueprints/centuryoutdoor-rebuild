@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/submit-lead.js","path":"/netlify/functions/submit-lead.js","sha":"35e26d6fe170031c8154ec8e3e5522af49cf9dba","mime_type":"application/javascript","size":2119,"site_id":"72d3f201-4a6f-4779-89dd-1b08f5e2caf2","deploy_id":"69d6a33429518efbc9b8c671"}

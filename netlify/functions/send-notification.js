@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/send-notification.js","path":"/netlify/functions/send-notification.js","sha":"fcdb1584edb202082739ede267bf336f2764ad5b","mime_type":"application/javascript","size":1965,"site_id":"72d3f201-4a6f-4779-89dd-1b08f5e2caf2","deploy_id":"69d6a33429518efbc9b8c671"}
